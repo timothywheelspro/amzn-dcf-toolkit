@@ -1,0 +1,16 @@
+# Excel temp files
+~$*.xlsx
+*.xlsm
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Sensitive / personal docs — keep out of public repo
+Leadership_Letter_*.docx
+RME_Technical_Starter_Packet.docx
+AMZN_DCF_csv/
